@@ -1,0 +1,8 @@
+name = "openclaw-status-api"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
+
+# R2 存储 - 用于保存状态数据
+[[r2_buckets]]
+binding = "STATUS_DATA"
+bucket_name = "openclaw-status-data"
